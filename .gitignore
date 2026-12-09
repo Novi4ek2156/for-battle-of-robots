@@ -5,8 +5,7 @@
 *.swp
 *.swo
 *~
-
-*.stl          
+key          
 *.step         
 *.stp         
 *.iges         
